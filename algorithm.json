@@ -1,0 +1,36 @@
+{
+  "slug": "drug-docking-vqe",
+  "name": "Drug-Target Docking Score (VQE)",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "Estimate drug-target binding affinity using VQE for the interaction Hamiltonian between a small molecule and protein binding site. Requires quantum chemistry stack to compute molecular interaction Hamiltonians from 3D geometry. Qubit Pharmaceuticals (ATLAS platform) uses similar approach with GPU+QM hybrid. Well beyond hardcoded Pauli strings \u2014 needs full electronic structure pipeline.",
+  "industries": [
+    "pharma",
+    "logistics"
+  ],
+  "techniques": [
+    "vqa"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "vqa",
+  "qubit_count": 12,
+  "tags": [
+    "vqe",
+    "biotech",
+    "drug-discovery",
+    "docking",
+    "advanced"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "complexity_classical": "DFT: O(n^3), FCI: O(2^n)",
+    "complexity_quantum": "O(poly(n)) per VQE iteration",
+    "year_introduced": 2020,
+    "references": [
+      "https://doi.org/10.1021/acs.jctc.0c01052"
+    ]
+  }
+}
